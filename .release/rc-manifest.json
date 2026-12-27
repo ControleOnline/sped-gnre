@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 2,
+  "branch": "rc/0.0.1-rc.2",
+  "baseMaster": "e756564da0eae807e81df1ed59fdf5e892b6a90d",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    6
+  ],
+  "taskRepository": "ControleOnline/sped-gnre",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/sped-gnre": "92b16dccaa6844e47c61be34525f36303d4948e7"
+  },
+  "sources": {
+    "task-6": "3afc0971f98bc9f0107368ca9b21ac3d15637158"
+  },
+  "validation": {
+    "rc2": "app-community#2189 (pacote): sped-gnre#6 composer.lock instalavel no PHP do CI + stub CertificatePfxFileOperation::open; QA/Security/Design-UX aceitos no pacote."
+  }
+}

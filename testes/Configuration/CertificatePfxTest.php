@@ -31,6 +31,10 @@ class TestCertificatePfx extends TestCase
                 ->disableOriginalConstructor()
                 ->getMock();
 
+        // PHP >= 7.4 reports array access on null; open() must return the parsed PKCS#12 data.
+        $stubFileOperation->method('open')
+                ->willReturn(['pkey' => 'private-key', 'cert' => 'certificate']);
+
         $stubFileOperation->expects($this->once())
                 ->method('writeFile')
                 ->will($this->returnValue('vfs://certificadoDir/metadata/certificado_Private.pem'));
@@ -46,6 +50,10 @@ class TestCertificatePfx extends TestCase
         $mockFileOperation = $this->getMockBuilder('\Sped\Gnre\Configuration\CertificatePfxFileOperation')
                 ->disableOriginalConstructor()
                 ->getMock();
+
+        // PHP >= 7.4 reports array access on null; open() must return the parsed PKCS#12 data.
+        $mockFileOperation->method('open')
+                ->willReturn(['pkey' => 'private-key', 'cert' => 'certificate']);
 
         $mockFileOperation->expects($this->once())
                 ->method('writeFile')

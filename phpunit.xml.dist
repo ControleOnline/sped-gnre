@@ -12,7 +12,7 @@
   forceCoversAnnotation="false"
   processIsolation="false"
   stopOnError="false"
-  stopOnFailure="true"
+  stopOnFailure="false"
   stopOnIncomplete="false"
   stopOnSkipped="false"
   testSuiteLoaderFile="./vendor/phpunit/phpunit/src/Runner/StandardTestSuiteLoader.php"

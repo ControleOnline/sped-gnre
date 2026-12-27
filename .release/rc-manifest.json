@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 1,
+  "branch": "rc/0.0.1-rc.1",
+  "baseMaster": "5448a8642fb2a3b1154f7bce33ddad39a43cf1ee",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    2
+  ],
+  "taskRepository": "ControleOnline/sped-gnre",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/sped-gnre": "f8d460db45a67dbcaae15dbc665c7144090967bc"
+  },
+  "sources": {
+    "task-2": "a937e352f6bceda7c40ea40420f71283046fe224"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}

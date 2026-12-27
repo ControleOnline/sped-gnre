@@ -17,7 +17,7 @@
         "dompdf/dompdf": "^3.1",
         "laminas/laminas-servicemanager": "~3.0",
         "laminas/laminas-barcode": "^2.3",
-        "smarty/smarty": "~3.1",
+        "smarty/smarty": "~5.9",
         "nfephp-org/sped-nfe": "~5.0",        
         "ext-gd": "*",
         "ext-dom": "*"

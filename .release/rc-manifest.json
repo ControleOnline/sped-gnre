@@ -1,21 +1,21 @@
 {
   "version": "0.0.1",
-  "rc": 1,
-  "branch": "rc/0.0.1-rc.1",
-  "baseMaster": "5448a8642fb2a3b1154f7bce33ddad39a43cf1ee",
+  "rc": 2,
+  "branch": "rc/0.0.1-rc.2",
+  "baseMaster": "e756564da0eae807e81df1ed59fdf5e892b6a90d",
   "baseTag": "v0.0.0",
   "tasks": [
-    2
+    6
   ],
   "taskRepository": "ControleOnline/sped-gnre",
   "frozen": true,
   "repositories": {
-    "ControleOnline/sped-gnre": "f8d460db45a67dbcaae15dbc665c7144090967bc"
+    "ControleOnline/sped-gnre": "92b16dccaa6844e47c61be34525f36303d4948e7"
   },
   "sources": {
-    "task-2": "a937e352f6bceda7c40ea40420f71283046fe224"
+    "task-6": "3afc0971f98bc9f0107368ca9b21ac3d15637158"
   },
   "validation": {
-    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+    "rc2": "app-community#2189 (pacote): sped-gnre#6 composer.lock instalavel no PHP do CI + stub CertificatePfxFileOperation::open; QA/Security/Design-UX aceitos no pacote."
   }
 }
